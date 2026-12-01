@@ -1,0 +1,154 @@
+---
+title: ""
+format:
+  html:
+    toc: false
+    embed-resources: true
+    smooth-scroll: true
+---
+<style>
+body {
+  background: #ffffff;
+  color: #17365D;
+  font-family: Arial, sans-serif;
+}
+main.content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+h2 {
+  color: #17365D;
+  font-weight: 700;
+  margin-top: 35px;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+.hero-text {
+  flex: 1;
+}
+.hero h1 {
+  color: #17365D;
+  font-size: 36px;
+  line-height: 1.35;
+  font-weight: 750;
+  margin-top: 0;
+}
+.hero img {
+  width: 190px;
+  height: auto;
+  object-fit: contain;
+  margin-top: 10px;
+}
+.variedad {
+  color: #17365D;
+  font-size: 22px;
+  margin-top: 25px;
+  margin-bottom: 35px;
+}
+.tabla {
+  border: 1px solid #CFD8E3;
+  border-radius: 9px;
+  padding: 22px 25px;
+  margin-bottom: 35px;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #17365D;
+  text-align: center;
+}
+th {
+  font-weight: 700;
+  border-bottom: 1px solid #AAB4C0;
+  padding: 16px 10px;
+}
+td {
+  padding: 17px 10px;
+  border-bottom: 1px solid #DDDDDD;
+}
+.tratamiento {
+  background: #17365D;
+  color: white;
+  text-align: center;
+  font-size: 34px;
+  font-weight: bold;
+  padding: 23px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+.descripcion {
+  border: 1px solid #CFD8E3;
+  border-radius: 9px;
+  padding: 25px;
+  line-height: 1.8;
+  color: #17365D;
+  text-align: justify;
+}
+.footer {
+  text-align: center;
+  margin-top: 45px;
+  padding: 22px;
+  border-top: 2px solid #17365D;
+  color: #17365D;
+  font-size: 15px;
+}
+@media (max-width: 650px) {
+  .hero { flex-direction: column; }
+  .hero h1 { font-size: 27px; }
+  .hero img { width: 150px; }
+  main.content { padding: 12px; }
+}
+</style>
+<div class='hero'>
+<div class='hero-text'>
+<h1>Eficacia de <i>Trichoderma harzianum</i> y ácido piroligneoso en el manejo de <i>Botrytis cinerea</i> en el cultivo de fresa (<i>Fragaria × ananassa</i>).</h1>
+</div>
+<img src='fresa.jpg' alt='Fresa San Andreas'>
+</div>
+<div class='variedad'><i>Fragaria × ananassa</i> Duchesne var. San Andreas</div>
+## Lugar de ejecución del experimento
+<div class='tabla'>
+<table>
+<thead><tr>
+<th>Institución</th>
+<th>Estación experimental</th>
+<th>Ubicación</th>
+</tr></thead>
+<tbody><tr>
+<td>INIA</td>
+<td>EEA Amazonas</td>
+<td>Chachapoyas, Amazonas</td>
+</tr></tbody>
+</table>
+</div>
+## Identificación del tratamiento
+<div class='tratamiento'>T0</div>
+<div class='tabla'>
+<table>
+<thead><tr>
+<th>Código</th>
+<th>Tratamiento</th>
+<th>Dosis</th>
+</tr></thead>
+<tbody><tr>
+<td>T0</td>
+<td>Testigo absoluto</td>
+<td>Sin aplicación</td>
+</tr></tbody>
+</table>
+</div>
+## Descripción experimental
+<div class='descripcion'>
+Parcela experimental sin aplicación de los productos evaluados. Este tratamiento constituye el testigo absoluto para comparar el comportamiento de los demás tratamientos frente a <i>Botrytis cinerea</i>.
+</div>
+<div class='footer'>
+<strong>ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS - INIA</strong><br>
+Investigación agraria en el cultivo de fresa
+</div>
