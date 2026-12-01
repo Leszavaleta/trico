@@ -172,7 +172,7 @@ INVESTIGACIÓN AGRÍCOLA · CULTIVO DE FRESA
 </div>
 
 <div class="titulo-proyecto">
-Eficacia de *Trichoderma harzianum* y ácido piroligneoso en el manejo de *Botrytis cinerea* en el cultivo de fresa (*Fragaria × ananassa*)
+Eficacia de *Trichoderma harzianum* y ácido piroleñoso en el manejo de *Botrytis cinerea* en el cultivo de fresa (*Fragaria × ananassa*)
 </div>
 
 <div class="lugar">
@@ -196,7 +196,7 @@ TRATAMIENTO T0 – TESTIGO ABSOLUTO
 ### 2. Descripción del tratamiento
 
 <div class="descripcion">
-El tratamiento T0 no recibe aplicación de <i>Trichoderma harzianum</i>, ácido piroligneoso ni fungicida comercial. Su función es servir como referencia experimental para comparar los resultados obtenidos con los demás tratamientos.
+El tratamiento T0 no recibe aplicación de <i>Trichoderma harzianum</i>, ácido piroleñoso ni fungicida comercial. Su función es servir como referencia experimental para comparar los resultados obtenidos con los demás tratamientos.
 </div>
 
 <div class="pie">
