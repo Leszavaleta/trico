@@ -1,0 +1,210 @@
+---
+title: ""
+output:
+  html_document:
+    self_contained: true
+    toc: false
+    theme: flatly
+    df_print: default
+---
+
+```{r configuracion, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  warning = FALSE,
+  message = FALSE
+)
+
+# Buscar la imagen automáticamente
+if (file.exists("fresa.jpg")) {
+  foto_fresa <- "fresa.jpg"
+} else if (file.exists(file.path("trico", "fresa.jpg"))) {
+  foto_fresa <- file.path("trico", "fresa.jpg")
+} else {
+  stop("No se encuentra fresa.jpg. Coloca la imagen en la carpeta del archivo Rmd o dentro de la carpeta trico.")
+}
+```
+
+<style>
+body {
+  font-family: "Arial", sans-serif;
+  color: #263238;
+  background-color: #f4f7fb;
+}
+
+.main-container {
+  max-width: 1050px;
+  background: white;
+  padding: 35px 45px;
+  margin-top: 25px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.encabezado {
+  border-bottom: 3px solid #17365d;
+  padding-bottom: 18px;
+  margin-bottom: 28px;
+  min-height: 145px;
+}
+
+.institucion {
+  color: #17365d;
+  font-size: 23px;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding-top: 20px;
+}
+
+.subtitulo {
+  color: #526579;
+  font-size: 14px;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+
+.foto-fresa {
+  width: 190px;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 9px;
+  border: 2px solid #dce5ef;
+  float: right;
+  margin-left: 20px;
+}
+
+.titulo-proyecto {
+  color: #17365d;
+  font-size: 25px;
+  font-weight: bold;
+  line-height: 1.4;
+  text-align: center;
+  margin: 30px 0 25px 0;
+}
+
+.lugar {
+  background: #edf3f9;
+  border-left: 5px solid #17365d;
+  padding: 15px 20px;
+  margin: 25px 0;
+  border-radius: 5px;
+}
+
+.lugar strong {
+  color: #17365d;
+}
+
+.tratamiento {
+  background: #17365d;
+  color: white;
+  padding: 18px 22px;
+  border-radius: 7px;
+  font-size: 23px;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 25px;
+}
+
+h3 {
+  color: #17365d;
+  font-size: 19px;
+  margin-top: 28px;
+  border-bottom: 2px solid #dce5ef;
+  padding-bottom: 9px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #17365d;
+  color: white;
+  padding: 13px;
+  text-align: left;
+}
+
+td {
+  padding: 13px;
+  border: 1px solid #dce3eb;
+}
+
+tr:nth-child(even) {
+  background-color: #f3f6fa;
+}
+
+.descripcion {
+  background: #f5f8fc;
+  border: 1px solid #dce5ef;
+  border-radius: 7px;
+  padding: 20px;
+  line-height: 1.8;
+  text-align: justify;
+  margin-top: 15px;
+}
+
+.pie {
+  border-top: 2px solid #17365d;
+  margin-top: 45px;
+  padding-top: 15px;
+  text-align: center;
+  color: #65758b;
+  font-size: 12px;
+}
+</style>
+
+<div class="encabezado">
+
+<img src="`r foto_fresa`" class="foto-fresa">
+
+<div class="institucion">
+EEA AMAZONAS – INIA
+</div>
+
+<div class="subtitulo">
+INVESTIGACIÓN AGRÍCOLA · CULTIVO DE FRESA
+</div>
+
+<div style="clear:both;"></div>
+</div>
+
+<div class="titulo-proyecto">
+Eficacia de *Trichoderma harzianum* y ácido piroleñoso en el manejo de *Botrytis cinerea* en el cultivo de fresa (*Fragaria × ananassa*)
+</div>
+
+<div class="lugar">
+<strong>LUGAR DE EJECUCIÓN:</strong><br>
+EEA Amazonas – INIA
+</div>
+
+<div class="tratamiento">
+TRATAMIENTO T3 – VINAGRE DE MADERA (DOSIS BAJA)
+</div>
+
+### 1. Identificación del tratamiento
+
+| Característica | Descripción |
+|:---|:---|
+| Código | T3 |
+| Tipo | Tratamiento con producto de origen vegetal |
+| Producto | Vinagre de madera (ácido piroleñoso) |
+| Dosis | 2 g/L |
+| Concentración | 2 gramos por litro de agua |
+
+### 2. Descripción del tratamiento
+
+<div class="descripcion">
+El tratamiento T3 consiste en la aplicación de vinagre de madera o ácido piroleñoso a una dosis de 2 g/L de agua en el cultivo de fresa. Este producto, obtenido mediante la condensación del humo generado durante la pirólisis de materiales lignocelulósicos, contiene diversos compuestos orgánicos que pueden presentar actividad biológica. Su aplicación se evalúa como alternativa para el manejo de <i>Botrytis cinerea</i>, comparando su eficacia con los demás tratamientos experimentales.
+</div>
+
+<div class="pie">
+ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS – INIA<br>
+Proyecto de investigación · Manejo de Botrytis cinerea en el cultivo de fresa
+</div>
+
+
+
+
