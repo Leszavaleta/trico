@@ -191,8 +191,8 @@ TRATAMIENTO T3 – VINAGRE DE MADERA (DOSIS BAJA)
 | Código | T3 |
 | Tipo | Tratamiento con producto de origen vegetal |
 | Producto | Vinagre de madera (ácido piroleñoso) |
-| Dosis | 2 g/L |
-| Concentración | 2 gramos por litro de agua |
+| Dosis | 2 ml/L |
+| Concentración | 2 mililitros por litro de agua |
 
 ### 2. Descripción del tratamiento
 
@@ -204,6 +204,9 @@ El tratamiento T3 consiste en la aplicación de vinagre de madera o ácido pirol
 ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS – INIA<br>
 Proyecto de investigación · Manejo de Botrytis cinerea en el cultivo de fresa
 </div>
+
+
+
 
 
 
