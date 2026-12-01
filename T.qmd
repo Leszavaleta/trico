@@ -161,7 +161,7 @@ tr:nth-child(even) {
 <img src="`r foto_fresa`" class="foto-fresa">
 
 <div class="institucion">
-ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS – INIA
+EEA AMAZONAS – INIA
 </div>
 
 <div class="subtitulo">
@@ -204,5 +204,107 @@ ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS – INIA<br>
 Proyecto de investigación · Manejo de Botrytis cinerea en el cultivo de fresa
 </div>
 
+
+
+
+
+
+
+
+# ============================================================
+# GENERAR QR GRANDE CON LOGO DEL INIA
+# ============================================================
+
+# 1. Instalar paquetes
+paquetes <- c("qrcode", "magick")
+
+for (p in paquetes) {
+  if (!requireNamespace(p, quietly = TRUE)) {
+    install.packages(p)
+  }
+}
+
+library(qrcode)
+library(magick)
+
+# 2. Enlace de la pagina web
+enlace <- "https://leszavaleta.github.io/trico/"
+
+# 3. Verificar logo
+if (!file.exists("inia.png")) {
+  stop("No se encuentra inia.png en la carpeta del proyecto.")
+}
+
+# 4. Generar el QR como matriz
+qr <- qrcode::qr_code(enlace)
+
+# Convertir el objeto QR a matriz logica
+qr_matriz <- as.matrix(qr)
+
+# 5. Guardar QR como imagen PNG
+archivo_qr <- "QR_TEMPORAL.png"
+
+png(
+  filename = archivo_qr,
+  width = 2400,
+  height = 2400,
+  bg = "white"
+)
+
+par(mar = c(0, 0, 0, 0))
+image(
+  x = 1:ncol(qr_matriz),
+  y = 1:nrow(qr_matriz),
+  z = t(qr_matriz[nrow(qr_matriz):1, ]),
+  col = c("white", "black"),
+  axes = FALSE,
+  xlab = "",
+  ylab = "",
+  useRaster = TRUE
+)
+
+dev.off()
+
+# 6. Leer QR
+qr_imagen <- magick::image_read(archivo_qr)
+
+# 7. Preparar logo
+logo <- magick::image_read("inia.png")
+logo <- magick::image_trim(logo)
+logo <- magick::image_resize(logo, "280x280")
+
+# 8. Fondo blanco para el logo
+fondo_logo <- magick::image_blank(
+  width = 400,
+  height = 400,
+  color = "white"
+)
+
+logo_centro <- magick::image_composite(
+  fondo_logo,
+  logo,
+  gravity = "center"
+)
+
+# 9. Insertar logo en el QR
+qr_final <- magick::image_composite(
+  qr_imagen,
+  logo_centro,
+  gravity = "center"
+)
+
+# 10. Guardar resultado final
+magick::image_write(
+  qr_final,
+  path = "QR_INIA_TRICHODERMA.png",
+  format = "png"
+)
+
+# 11. Mostrar resultado
+print(qr_final)
+
+cat("\nQR GENERADO CORRECTAMENTE\n")
+cat("Archivo: QR_INIA_TRICHODERMA.png\n")
+cat("Enlace:", enlace, "\n")
 
 

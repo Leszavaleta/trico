@@ -186,7 +186,7 @@ tr:nth-child(even) {
 <div class="encabezado">
 <p><img src="fresa.jpg" class="foto-fresa"></p>
 <div class="institucion">
-<p>ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS – INIA</p>
+<p>EEA AMAZONAS – INIA</p>
 </div>
 <div class="subtitulo">
 <p>INVESTIGACIÓN AGRÍCOLA · CULTIVO DE FRESA</p>
@@ -241,6 +241,70 @@ tr:nth-child(even) {
 <div class="pie">
 <p>ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS – INIA<br> Proyecto de investigación · Manejo de Botrytis cinerea en el cultivo de fresa</p>
 </div>
+</section>
+<section id="section" class="level1">
+<h1>============================================================</h1>
+</section>
+<section id="generar-qr-grande-con-logo-del-inia" class="level1">
+<h1>GENERAR QR GRANDE CON LOGO DEL INIA</h1>
+</section>
+<section id="section-1" class="level1">
+<h1>============================================================</h1>
+</section>
+<section id="instalar-paquetes" class="level1">
+<h1>1. Instalar paquetes</h1>
+<p>paquetes &lt;- c(“qrcode”, “magick”)</p>
+<p>for (p in paquetes) { if (!requireNamespace(p, quietly = TRUE)) { install.packages(p) } }</p>
+<p>library(qrcode) library(magick)</p>
+</section>
+<section id="enlace-de-la-pagina-web" class="level1">
+<h1>2. Enlace de la pagina web</h1>
+<p>enlace &lt;- “https://leszavaleta.github.io/trico/”</p>
+</section>
+<section id="verificar-logo" class="level1">
+<h1>3. Verificar logo</h1>
+<p>if (!file.exists(“inia.png”)) { stop(“No se encuentra inia.png en la carpeta del proyecto.”) }</p>
+</section>
+<section id="generar-el-qr-como-matriz" class="level1">
+<h1>4. Generar el QR como matriz</h1>
+<p>qr &lt;- qrcode::qr_code(enlace)</p>
+</section>
+<section id="convertir-el-objeto-qr-a-matriz-logica" class="level1">
+<h1>Convertir el objeto QR a matriz logica</h1>
+<p>qr_matriz &lt;- as.matrix(qr)</p>
+</section>
+<section id="guardar-qr-como-imagen-png" class="level1">
+<h1>5. Guardar QR como imagen PNG</h1>
+<p>archivo_qr &lt;- “QR_TEMPORAL.png”</p>
+<p>png( filename = archivo_qr, width = 2400, height = 2400, bg = “white” )</p>
+<p>par(mar = c(0, 0, 0, 0)) image( x = 1:ncol(qr_matriz), y = 1:nrow(qr_matriz), z = t(qr_matriz[nrow(qr_matriz):1, ]), col = c(“white”, “black”), axes = FALSE, xlab = ““, ylab =”“, useRaster = TRUE )</p>
+<p>dev.off()</p>
+</section>
+<section id="leer-qr" class="level1">
+<h1>6. Leer QR</h1>
+<p>qr_imagen &lt;- magick::image_read(archivo_qr)</p>
+</section>
+<section id="preparar-logo" class="level1">
+<h1>7. Preparar logo</h1>
+<p>logo &lt;- magick::image_read(“inia.png”) logo &lt;- magick::image_trim(logo) logo &lt;- magick::image_resize(logo, “280x280”)</p>
+</section>
+<section id="fondo-blanco-para-el-logo" class="level1">
+<h1>8. Fondo blanco para el logo</h1>
+<p>fondo_logo &lt;- magick::image_blank( width = 400, height = 400, color = “white” )</p>
+<p>logo_centro &lt;- magick::image_composite( fondo_logo, logo, gravity = “center” )</p>
+</section>
+<section id="insertar-logo-en-el-qr" class="level1">
+<h1>9. Insertar logo en el QR</h1>
+<p>qr_final &lt;- magick::image_composite( qr_imagen, logo_centro, gravity = “center” )</p>
+</section>
+<section id="guardar-resultado-final" class="level1">
+<h1>10. Guardar resultado final</h1>
+<p>magick::image_write( qr_final, path = “QR_INIA_TRICHODERMA.png”, format = “png” )</p>
+</section>
+<section id="mostrar-resultado" class="level1">
+<h1>11. Mostrar resultado</h1>
+<p>print(qr_final)</p>
+<p>cat(“GENERADO CORRECTAMENTE”) cat(“Archivo: QR_INIA_TRICHODERMA.png”) cat(“Enlace:”, enlace, “”)</p>
 </section>
 
 </main>
