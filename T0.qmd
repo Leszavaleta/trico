@@ -1,0 +1,121 @@
+---
+title: ""
+format:
+  html:
+    toc: false
+    embed-resources: true
+---
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #FFFFFF;
+  color: #263238;
+}
+main {
+  max-width: 1050px;
+  margin: auto;
+}
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin: 25px 0;
+}
+.titulo {
+  color: #142D4E;
+  font-size: 34px;
+  font-weight: bold;
+  line-height: 1.35;
+}
+.foto {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+.cientifico {
+  color: #142D4E;
+  font-size: 19px;
+  margin-bottom: 30px;
+}
+.subtitulo {
+  color: #142D4E;
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+.cuadro {
+  border: 1px solid #D0D7DE;
+  border-radius: 7px;
+  padding: 20px;
+  margin: 15px 0;
+  background: #FFFFFF;
+}
+.codigo {
+  background: #142D4E;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 28px;
+  font-weight: bold;
+  border-radius: 7px;
+}
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+.tabla th {
+  color: #142D4E;
+  padding: 14px;
+  border-bottom: 1px solid #999;
+}
+.tabla td {
+  padding: 15px;
+  border-bottom: 1px solid #DDD;
+}
+.pie {
+  text-align: center;
+  color: #142D4E;
+  margin-top: 30px;
+  padding: 20px;
+}
+@media(max-width:600px) {
+  .titulo {font-size:23px;}
+  .foto {width:100px;height:100px;}
+}
+</style>
+
+<div class="encabezado">
+<div class="titulo">
+Eficacia de <i>Trichoderma harzianum</i> y ácido piroligneoso en el manejo de <i>Botrytis cinerea</i> en el cultivo de fresa (<i>Fragaria × ananassa</i>).
+</div>
+<img src="fresa.jpg" class="foto" alt="Fresa San Andreas">
+</div>
+<div class="cientifico">
+<i>Fragaria × ananassa</i> Duchesne var. San Andreas
+</div>
+<div class="subtitulo">Lugar de ejecución del experimento</div>
+<div class="cuadro">
+<table class="tabla">
+<tr><th>Institución</th><th>Estación experimental</th><th>Ubicación</th></tr>
+<tr><td>INIA</td><td>EEA Amazonas</td><td>Chachapoyas, Amazonas</td></tr>
+</table>
+</div>
+<div class="subtitulo">Identificación del tratamiento</div>
+<div class="codigo">T0</div>
+<div class="cuadro">
+<table class="tabla">
+<tr><th>Código</th><th>Tratamiento</th><th>Dosis</th></tr>
+<tr><td>T0</td><td>Testigo absoluto</td><td>Sin aplicación</td></tr>
+</table>
+</div>
+<div class="subtitulo">Descripción experimental</div>
+<div class="cuadro">
+Parcela experimental sin aplicación de los productos evaluados. Este tratamiento constituye el testigo absoluto para comparar el comportamiento de los demás tratamientos frente a <i>Botrytis cinerea</i>.
+</div>
+<div class="pie">
+<strong>ESTACIÓN EXPERIMENTAL AGRARIA AMAZONAS - INIA</strong>
+<br>Investigación agraria en el cultivo de fresa
+</div>
