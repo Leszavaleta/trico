@@ -1,0 +1,8 @@
+[1,"==> quarto preview T.qmd --to default --no-watch-inputs --no-browse\n\n"]
+[1,"\r\n\r\nprocessing file: T.qmd\r\n\r  |                                                            \r  |                                                      |   0%\r  |                                                            \r  |..................                                    |  33%                \r  |                                                            \r  |....................................                  |  67% [configuracion]"]
+[1,"\r  |                                                            \r  |......................................................| 100%                "]
+[1,"\r                                                                                                          \r\noutput file: T.knit.md\r\n\r\n"]
+[1,"pandoc \n  to: html\n  output-file: T.html\n  standalone: true\n  section-divs: true\n  html-math-method: mathjax\n  wrap: none\n  default-image-extension: png\n  \nmetadata\n  document-css: false\n  link-citations: true\n  date-format: long\n  lang: en\n  title: ''\n  \n"]
+[1,"Output created: T.html\n\nWatching files for changes\n"]
+[1,"Browse at http://localhost:5161/\n"]
+[1,"Listening on http://127.0.0.1:5161/\n"]
